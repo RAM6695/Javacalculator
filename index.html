@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Tea Shop - Premium Teas & Blends</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-leaf"></i>
+                <span>Serenity Tea</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Serenity Tea Shop</h1>
+            <p class="hero-subtitle">Discover the finest collection of premium teas from around the world</p>
+            <button class="cta-button" onclick="scrollToSection('products')">
+                Explore Our Teas
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+        <div class="hero-image">
+            <div class="tea-cup-animation"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>For over three decades, Serenity Tea Shop has been dedicated to bringing you the world's finest teas. We source our leaves directly from tea gardens across Asia, ensuring the highest quality and freshest flavors in every cup.</p>
+                    <p>Our passion for tea goes beyond just selling - we're committed to educating our customers about the rich traditions and health benefits of tea culture.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>30+</h3>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100+</h3>
+                            <p>Tea Varieties</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50k+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-seedling"></i>
+                        <p>Tea Garden</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Premium Collection</h2>
+            <div class="product-grid">
+                <div class="product-card" data-category="green">
+                    <div class="product-image">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Green Tea Collection</h3>
+                    <p>Fresh and delicate green teas with antioxidant properties</p>
+                    <span class="price">From $15.99</span>
+                    <button class="product-btn">View Collection</button>
+                </div>
+                <div class="product-card" data-category="black">
+                    <div class="product-image">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Black Tea Collection</h3>
+                    <p>Bold and robust black teas perfect for morning energy</p>
+                    <span class="price">From $12.99</span>
+                    <button class="product-btn">View Collection</button>
+                </div>
+                <div class="product-card" data-category="herbal">
+                    <div class="product-image">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Herbal Tea Collection</h3>
+                    <p>Caffeine-free herbal blends for relaxation and wellness</p>
+                    <span class="price">From $18.99</span>
+                    <button class="product-btn">View Collection</button>
+                </div>
+                <div class="product-card" data-category="oolong">
+                    <div class="product-image">
+                        <i class="fas fa-yin-yang"></i>
+                    </div>
+                    <h3>Oolong Tea Collection</h3>
+                    <p>Traditional oolong teas with complex flavors and aromas</p>
+                    <span class="price">From $22.99</span>
+                    <button class="product-btn">View Collection</button>
+                </div>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Teas</button>
+                <button class="filter-btn" data-filter="green">Green Tea</button>
+                <button class="filter-btn" data-filter="black">Black Tea</button>
+                <button class="filter-btn" data-filter="herbal">Herbal Tea</button>
+                <button class="filter-btn" data-filter="oolong">Oolong Tea</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Serenity Tea?</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Free Shipping</h3>
+                    <p>Free delivery on orders over $50</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-award"></i>
+                    <h3>Premium Quality</h3>
+                    <p>Hand-selected teas from the finest gardens</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-clock"></i>
+                    <h3>Fresh Daily</h3>
+                    <p>Freshly packed and shipped daily</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-heart"></i>
+                    <h3>Customer Care</h3>
+                    <p>Dedicated support for all your tea needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for tea tips, new arrivals, and exclusive offers</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Visit Our Store</h3>
+                            <p>123 Tea Garden Street<br>Wellness District, City 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>hello@serenitytea.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Store Hours</h3>
+                            <p>Mon-Sat: 9AM-8PM<br>Sunday: 10AM-6PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Serenity Tea</span>
+                    </div>
+                    <p>Your trusted partner in the journey of tea discovery and wellness.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Tea Categories</h3>
+                    <ul>
+                        <li><a href="#">Green Tea</a></li>
+                        <li><a href="#">Black Tea</a></li>
+                        <li><a href="#">Herbal Tea</a></li>
+                        <li><a href="#">Oolong Tea</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Serenity Tea Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
